@@ -1,0 +1,569 @@
+{
+  "format": "ability-export-v1",
+  "date": "2026-12-20",
+  "ability_version": "v4",
+  "races": [
+    {
+      "netkeiba_race_id": "202606050610",
+      "unmatched": [],
+      "horses": [
+        {
+          "horse_no": 1,
+          "horse_name": "シーズザスローン",
+          "horse_key": "シーズザスローン|2023",
+          "win_score": 100,
+          "rank": 1
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "ヴァナルガンド",
+          "horse_key": "ヴァナルガンド|2020",
+          "win_score": 77.81864497013599,
+          "rank": 3
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "メディチパワー",
+          "horse_key": "メディチパワー|2023",
+          "win_score": 99.32047593250296,
+          "rank": 2
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "オレデイイノカ",
+          "horse_key": "オレデイイノカ|2018",
+          "win_score": 10.251015098956543,
+          "rank": 9
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "プレシャスデイ",
+          "horse_key": "プレシャスデイ|2022",
+          "win_score": 0,
+          "rank": 10
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "キョウエイフロイデ",
+          "horse_key": "キョウエイフロイデ|2021",
+          "win_score": 76.11623512088022,
+          "rank": 4
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "エリカサファイア",
+          "horse_key": "エリカサファイア|2021",
+          "win_score": 46.11304970816084,
+          "rank": 6
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "ホウオウバリスタ",
+          "horse_key": "ホウオウバリスタ|2019",
+          "win_score": 40.88557258116802,
+          "rank": 7
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "サトミノエンジェル",
+          "horse_key": "サトミノエンジェル|2022",
+          "win_score": 40.20691764089337,
+          "rank": 8
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "ラフエイジアン",
+          "horse_key": "ラフエイジアン|2020",
+          "win_score": 65.95058552216419,
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "netkeiba_race_id": "202609050610",
+      "unmatched": [],
+      "horses": [
+        {
+          "horse_no": 1,
+          "horse_name": "ヴァンヤール",
+          "horse_key": "ヴァンヤール|2018",
+          "win_score": 67.06996442376656,
+          "rank": 11
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "ソーニーイシュー",
+          "horse_key": "ソーニーイシュー|2021",
+          "win_score": 0,
+          "rank": 16
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "クインズショコラ",
+          "horse_key": "クインズショコラ|2022",
+          "win_score": 100,
+          "rank": 1
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "ハナウマビーチ",
+          "horse_key": "ハナウマビーチ|2022",
+          "win_score": 93.50962973188898,
+          "rank": 3
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "キングスコール",
+          "horse_key": "キングスコール|2022",
+          "win_score": 7.827341879795349,
+          "rank": 15
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "ゴールデンクラウド",
+          "horse_key": "ゴールデンクラウド|2022",
+          "win_score": 83.42295488153081,
+          "rank": 7
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "ベルウェザー",
+          "horse_key": "ベルウェザー|2021",
+          "win_score": 34.23026890695192,
+          "rank": 14
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "トリポリタニア",
+          "horse_key": "トリポリタニア|2022",
+          "win_score": 90.31834727944297,
+          "rank": 4
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "マイノワール",
+          "horse_key": "マイノワール|2021",
+          "win_score": 76.51903873801368,
+          "rank": 10
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "アピーリングルック",
+          "horse_key": "アピーリングルック|2021",
+          "win_score": 60.42043612260667,
+          "rank": 12
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "ミッキーヌチバナ",
+          "horse_key": "ミッキーヌチバナ|2018",
+          "win_score": 80.57173889005192,
+          "rank": 9
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "シンビリーブ",
+          "horse_key": "シンビリーブ|2022",
+          "win_score": 97.02813490762976,
+          "rank": 2
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "リアライズカミオン",
+          "horse_key": "リアライズカミオン|2022",
+          "win_score": 49.996764084834425,
+          "rank": 13
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "カナルビーグル",
+          "horse_key": "カナルビーグル|2022",
+          "win_score": 85.95016696687757,
+          "rank": 6
+        },
+        {
+          "horse_no": 15,
+          "horse_name": "ショウナンバンライ",
+          "horse_key": "ショウナンバンライ|2023",
+          "win_score": 89.26341496571378,
+          "rank": 5
+        },
+        {
+          "horse_no": 16,
+          "horse_name": "サイモンシュバリエ",
+          "horse_key": "サイモンシュバリエ|2022",
+          "win_score": 82.13706786747403,
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "netkeiba_race_id": "202607040611",
+      "unmatched": [],
+      "horses": [
+        {
+          "horse_no": 1,
+          "horse_name": "ナイトアクアリウム",
+          "horse_key": "ナイトアクアリウム|2020",
+          "win_score": 72.23696886122994,
+          "rank": 6
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "バトゥーキ",
+          "horse_key": "バトゥーキ|2020",
+          "win_score": 69.55540989028782,
+          "rank": 9
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "ドラゴンテイラー",
+          "horse_key": "ドラゴンテイラー|2022",
+          "win_score": 26.040928843719733,
+          "rank": 14
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "フェルヴェンテ",
+          "horse_key": "フェルヴェンテ|2020",
+          "win_score": 59.951565667335515,
+          "rank": 11
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "ピエマンソン",
+          "horse_key": "ピエマンソン|2022",
+          "win_score": 100,
+          "rank": 1
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "アスクアイルビゼア",
+          "horse_key": "アスクアイルビゼア|2021",
+          "win_score": 40.730508765953935,
+          "rank": 12
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "マジッククッキー",
+          "horse_key": "マジッククッキー|2023",
+          "win_score": 93.97157561756835,
+          "rank": 2
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "スマートジュリアス",
+          "horse_key": "スマートジュリアス|2023",
+          "win_score": 74.86676480322873,
+          "rank": 5
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "モンブランミノル",
+          "horse_key": "モンブランミノル|2021",
+          "win_score": 23.77238167796204,
+          "rank": 15
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "メイクアリープ",
+          "horse_key": "メイクアリープ|2019",
+          "win_score": 0,
+          "rank": 16
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "オウギノカナメ",
+          "horse_key": "オウギノカナメ|2020",
+          "win_score": 77.94993238818194,
+          "rank": 4
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "ゲイルライダー",
+          "horse_key": "ゲイルライダー|2022",
+          "win_score": 70.23370592386402,
+          "rank": 8
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "エスカル",
+          "horse_key": "エスカル|2021",
+          "win_score": 34.19585001194131,
+          "rank": 13
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "ルクスデイジー",
+          "horse_key": "ルクスデイジー|2022",
+          "win_score": 89.14756007912756,
+          "rank": 3
+        },
+        {
+          "horse_no": 15,
+          "horse_name": "ヨリノレジェンド",
+          "horse_key": "ヨリノレジェンド|2022",
+          "win_score": 70.76701225071398,
+          "rank": 7
+        },
+        {
+          "horse_no": 16,
+          "horse_name": "クインズデネブ",
+          "horse_key": "クインズデネブ|2021",
+          "win_score": 68.16623443519372,
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "netkeiba_race_id": "202606050611",
+      "unmatched": [],
+      "horses": [
+        {
+          "horse_no": 1,
+          "horse_name": "シンハナーダ",
+          "horse_key": "シンハナーダ|2021",
+          "win_score": 30.32274534346562,
+          "rank": 10
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "ダイシンヤマト",
+          "horse_key": "ダイシンヤマト|2020",
+          "win_score": 36.59741872112357,
+          "rank": 7
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "ショウナンマグマ",
+          "horse_key": "ショウナンマグマ|2019",
+          "win_score": 9.917462245137838,
+          "rank": 15
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "テリオスララ",
+          "horse_key": "テリオスララ|2022",
+          "win_score": 14.624126484487693,
+          "rank": 13
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "ハワイアンティアレ",
+          "horse_key": "ハワイアンティアレ|2021",
+          "win_score": 57.02218810566681,
+          "rank": 4
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "アマイ",
+          "horse_key": "アマイ|2020",
+          "win_score": 64.07597153840786,
+          "rank": 3
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "ラーンザロープス",
+          "horse_key": "ラーンザロープス|2021",
+          "win_score": 100,
+          "rank": 1
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "マイネルケレリウス",
+          "horse_key": "マイネルケレリウス|2020",
+          "win_score": 32.1372064550946,
+          "rank": 8
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "ビーアストニッシド",
+          "horse_key": "ビーアストニッシド|2019",
+          "win_score": 11.576336090880893,
+          "rank": 14
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "ミラビリスマジック",
+          "horse_key": "ミラビリスマジック|2021",
+          "win_score": 89.60720752332874,
+          "rank": 2
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "ヴァルキリーバース",
+          "horse_key": "ヴァルキリーバース|2022",
+          "win_score": 23.750404493714612,
+          "rank": 11
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "オニャンコポン",
+          "horse_key": "オニャンコポン|2019",
+          "win_score": 0,
+          "rank": 16
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "マイネルオーシャン",
+          "horse_key": "マイネルオーシャン|2021",
+          "win_score": 46.3728736113972,
+          "rank": 6
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "フレミングフープ",
+          "horse_key": "フレミングフープ|2021",
+          "win_score": 18.884105740734274,
+          "rank": 12
+        },
+        {
+          "horse_no": 15,
+          "horse_name": "キャントウェイト",
+          "horse_key": "キャントウェイト|2021",
+          "win_score": 54.347323598039985,
+          "rank": 5
+        },
+        {
+          "horse_no": 16,
+          "horse_name": "シルトホルン",
+          "horse_key": "シルトホルン|2020",
+          "win_score": 30.337797814105993,
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "netkeiba_race_id": "202609050611",
+      "unmatched": [],
+      "horses": [
+        {
+          "horse_no": 1,
+          "horse_name": "ニシノフランケン",
+          "horse_key": "ニシノフランケン|2024",
+          "win_score": 38.26734318614346,
+          "rank": 14
+        },
+        {
+          "horse_no": 2,
+          "horse_name": "ブルージェイ",
+          "horse_key": "ブルージェイ|2024",
+          "win_score": 94.70144885571693,
+          "rank": 2
+        },
+        {
+          "horse_no": 3,
+          "horse_name": "レゾルーティオ",
+          "horse_key": "レゾルーティオ|2024",
+          "win_score": 10.866067754806249,
+          "rank": 17
+        },
+        {
+          "horse_no": 4,
+          "horse_name": "サトノハクマイ",
+          "horse_key": "サトノハクマイ|2024",
+          "win_score": 54.23664589516767,
+          "rank": 13
+        },
+        {
+          "horse_no": 5,
+          "horse_name": "ブレイクソロ",
+          "horse_key": "ブレイクソロ|2024",
+          "win_score": 82.91975458205529,
+          "rank": 4
+        },
+        {
+          "horse_no": 6,
+          "horse_name": "ロンドンガーズ",
+          "horse_key": "ロンドンガーズ|2024",
+          "win_score": 15.501006239609652,
+          "rank": 16
+        },
+        {
+          "horse_no": 7,
+          "horse_name": "ティフォシ",
+          "horse_key": "ティフォシ|2024",
+          "win_score": 56.06377223332425,
+          "rank": 12
+        },
+        {
+          "horse_no": 8,
+          "horse_name": "イッペイ",
+          "horse_key": "イッペイ|2024",
+          "win_score": 67.94731914565666,
+          "rank": 8
+        },
+        {
+          "horse_no": 9,
+          "horse_name": "カレンハウ",
+          "horse_key": "カレンハウ|2024",
+          "win_score": 88.78754234060952,
+          "rank": 3
+        },
+        {
+          "horse_no": 10,
+          "horse_name": "トウシンマジック",
+          "horse_key": "トウシンマジック|2024",
+          "win_score": 61.05410145758471,
+          "rank": 11
+        },
+        {
+          "horse_no": 11,
+          "horse_name": "ブラッドバローズ",
+          "horse_key": "ブラッドバローズ|2024",
+          "win_score": 67.54254388307065,
+          "rank": 9
+        },
+        {
+          "horse_no": 12,
+          "horse_name": "ラスゲアード",
+          "horse_key": "ラスゲアード|2024",
+          "win_score": 62.088705946667154,
+          "rank": 10
+        },
+        {
+          "horse_no": 13,
+          "horse_name": "シェフザーデ",
+          "horse_key": "シェフザーデ|2024",
+          "win_score": 81.6508327791913,
+          "rank": 5
+        },
+        {
+          "horse_no": 14,
+          "horse_name": "ボーデコール",
+          "horse_key": "ボーデコール|2024",
+          "win_score": 100,
+          "rank": 1
+        },
+        {
+          "horse_no": 15,
+          "horse_name": "ホウキフジ",
+          "horse_key": "ホウキフジ|2024",
+          "win_score": 21.79435893113136,
+          "rank": 15
+        },
+        {
+          "horse_no": 16,
+          "horse_name": "レッドレヴェリー",
+          "horse_key": "レッドレヴェリー|2024",
+          "win_score": 0,
+          "rank": 18
+        },
+        {
+          "horse_no": 17,
+          "horse_name": "レッチュベルク",
+          "horse_key": "レッチュベルク|2024",
+          "win_score": 70.24648995417755,
+          "rank": 7
+        },
+        {
+          "horse_no": 18,
+          "horse_name": "ディープリメンバー",
+          "horse_key": "ディープリメンバー|2024",
+          "win_score": 72.44459127372923,
+          "rank": 6
+        }
+      ]
+    }
+  ]
+}
